@@ -42,24 +42,27 @@ defmodule CinderShowcaseWeb.HomeLive.Index do
           </div>
         </div>
       </div>
-
-      <!-- Features Grid -->
+      
+    <!-- Features Grid -->
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <h2 class="text-3xl font-bold text-center text-gray-900 mb-12">
           Powerful Features Out of the Box
         </h2>
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          <div :for={feature <- @features} class="bg-white rounded-xl shadow-lg p-6 hover:shadow-xl transition-shadow">
+          <div
+            :for={feature <- @features}
+            class="bg-white rounded-xl shadow-lg p-6 hover:shadow-xl transition-shadow"
+          >
             <div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mb-4">
               <div class={"h-6 w-6 text-purple-600 #{feature.icon}"}></div>
             </div>
-            <h3 class="text-xl font-semibold text-gray-900 mb-2"><%= feature.title %></h3>
-            <p class="text-gray-600"><%= feature.description %></p>
+            <h3 class="text-xl font-semibold text-gray-900 mb-2">{feature.title}</h3>
+            <p class="text-gray-600">{feature.description}</p>
           </div>
         </div>
       </div>
-
-      <!-- Navigation Cards -->
+      
+    <!-- Navigation Cards -->
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <h2 class="text-3xl font-bold text-center text-gray-900 mb-12">
           Explore the Showcase
@@ -119,8 +122,8 @@ defmodule CinderShowcaseWeb.HomeLive.Index do
           </.link>
         </div>
       </div>
-
-      <!-- Stats Section -->
+      
+    <!-- Stats Section -->
       <div class="bg-purple-600 text-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
           <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
@@ -152,17 +155,20 @@ defmodule CinderShowcaseWeb.HomeLive.Index do
       %{
         icon: "hero-table-cells",
         title: "Smart Tables",
-        description: "Automatically generate rich data tables from your Ash resources with zero configuration."
+        description:
+          "Automatically generate rich data tables from your Ash resources with zero configuration."
       },
       %{
         icon: "hero-funnel",
         title: "Advanced Filtering",
-        description: "Multiple filter types including text, select, date range, boolean, and numeric filters."
+        description:
+          "Multiple filter types including text, select, date range, boolean, and numeric filters."
       },
       %{
         icon: "hero-arrows-up-down",
         title: "Sorting & Pagination",
-        description: "Built-in sorting for all columns with efficient offset and keyset pagination."
+        description:
+          "Built-in sorting for all columns with efficient offset and keyset pagination."
       },
       %{
         icon: "hero-paint-brush",

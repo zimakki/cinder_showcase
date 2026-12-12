@@ -5,13 +5,20 @@ defmodule CinderShowcase.MixProject do
     [
       app: :cinder_showcase,
       version: "0.1.0",
-      elixir: "~> 1.15",
+      elixir: "~> 1.20",
       elixirc_paths: elixirc_paths(Mix.env()),
+      elixirc_options: [warnings_as_errors: true],
       start_permanent: Mix.env() == :prod,
       aliases: aliases(),
       deps: deps(),
       listeners: [Phoenix.CodeReloader],
       consolidate_protocols: Mix.env() != :dev
+    ]
+  end
+
+  def cli do
+    [
+      preferred_envs: [precommit: :test]
     ]
   end
 
@@ -90,6 +97,11 @@ defmodule CinderShowcase.MixProject do
         "tailwind cinder_showcase --minify",
         "esbuild cinder_showcase --minify",
         "phx.digest"
+      ],
+      precommit: [
+        "compile --warnings-as-errors",
+        "format --check-formatted",
+        "test --warnings-as-errors"
       ]
     ]
   end

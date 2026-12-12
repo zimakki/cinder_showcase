@@ -10,7 +10,12 @@ defmodule CinderShowcase.Showcase.Comment do
   end
 
   actions do
-    defaults [:read, :destroy, create: [:content, :approved, :post_id, :author_id], update: [:content, :approved, :post_id, :author_id]]
+    defaults [
+      :read,
+      :destroy,
+      create: [:content, :approved, :post_id, :author_id],
+      update: [:content, :approved, :post_id, :author_id]
+    ]
   end
 
   attributes do

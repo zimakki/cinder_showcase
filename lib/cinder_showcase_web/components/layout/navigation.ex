@@ -16,8 +16,8 @@ defmodule CinderShowcaseWeb.Components.Layout.Navigation do
                 Cinder
               </span>
             </.link>
-
-            <!-- Navigation Links -->
+            
+    <!-- Navigation Links -->
             <div class="hidden sm:ml-10 sm:flex sm:space-x-8">
               <.nav_link href="/tables" current_path={@current_path}>
                 Tables
@@ -30,8 +30,8 @@ defmodule CinderShowcaseWeb.Components.Layout.Navigation do
               </.nav_link>
             </div>
           </div>
-
-          <!-- Right side links -->
+          
+    <!-- Right side links -->
           <div class="flex items-center space-x-4">
             <a
               href="https://github.com/ash-project/cinder"
@@ -66,7 +66,7 @@ defmodule CinderShowcaseWeb.Components.Layout.Navigation do
 
     ~H"""
     <.link navigate={@href} class={@class}>
-      <%= render_slot(@inner_block) %>
+      {render_slot(@inner_block)}
     </.link>
     """
   end
