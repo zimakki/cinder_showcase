@@ -33,7 +33,7 @@ defmodule CinderShowcaseWeb.Layouts do
   def app(assigns) do
     current_path = Map.get(assigns, :current_path, "/")
     assigns = assign(assigns, :current_path, current_path)
-    
+
     ~H"""
     <.navigation current_path={@current_path} />
 
